@@ -1,13 +1,15 @@
 cff-version: 1.2.0
-title: "RedX: template-based redshift and classification for SPHEREx spectrophotometry"
-message: "If you use this software, please cite it as below."
+title: "RedX: quasars and their redshifts from SPHEREx spectra"
+message: "If you use RedX, please cite it together with the template and data papers listed under references."
 type: software
 authors:
   - family-names: Pallikkara
     given-names: Romeo
-repository-code: "https://github.com/romeopallikkara/redx"
-license: MIT
-version: 0.1.0.dev0
+repository-code: "https://github.com/RomeoPallikkara/redx"
+license:
+  - MIT
+  - CC-BY-4.0
+version: 1.0.0
 keywords:
   - astronomy
   - SPHEREx
@@ -16,35 +18,48 @@ keywords:
   - spectrophotometry
 references:
   - type: article
-    title: "An X-Shooter composite of bright 1 < z < 2 quasars from UV to infrared"
+    title: "An Atlas of Galaxy Spectral Energy Distributions from the Ultraviolet to the Mid-Infrared"
     authors:
-      - family-names: Selsing
-        given-names: J.
-    journal: "Astronomy & Astrophysics"
-    volume: 585
-    start: A87
-    year: 2016
-    doi: 10.1051/0004-6361/201527096
+      - family-names: Brown
+        given-names: Michael J. I.
+    journal: "The Astrophysical Journal Supplement Series"
+    volume: 212
+    issue: 2
+    start: 18
+    year: 2014
+    doi: 10.1088/0067-0049/212/2/18
   - type: article
-    title: "Spectral Energy Distributions of Hard X-Ray Selected AGN in the XMM-Newton Medium Deep Survey"
+    title: "The Propagation of Uncertainties in Stellar Population Synthesis Modeling. I. The Relevance of Uncertain Aspects of Stellar Evolution and the Initial Mass Function to the Derived Physical Properties of Galaxies"
+    notes: "FSPS, which provides the C3K model stars"
     authors:
-      - family-names: Polletta
-        given-names: M.
+      - family-names: Conroy
+        given-names: Charlie
+      - family-names: Gunn
+        given-names: James E.
+      - family-names: White
+        given-names: Martin
     journal: "The Astrophysical Journal"
-    volume: 663
-    start: 81
-    year: 2007
-    doi: 10.1086/518113
+    volume: 699
+    issue: 1
+    start: 486
+    end: 506
+    year: 2009
+    doi: 10.1088/0004-637X/699/1/486
   - type: article
-    title: "Composite Quasar Spectra from the Sloan Digital Sky Survey"
+    title: "The Propagation of Uncertainties in Stellar Population Synthesis Modeling. III. Model Calibration, Comparison, and Evaluation"
+    notes: "FSPS, which provides the C3K model stars"
     authors:
-      - family-names: Vanden Berk
-        given-names: D. E.
-    journal: "The Astronomical Journal"
-    volume: 122
-    start: 549
-    year: 2001
-    doi: 10.1086/321167
+      - family-names: Conroy
+        given-names: Charlie
+      - family-names: Gunn
+        given-names: James E.
+    journal: "The Astrophysical Journal"
+    volume: 712
+    issue: 2
+    start: 833
+    end: 857
+    year: 2010
+    doi: 10.1088/0004-637X/712/2/833
   - type: article
     title: "SPHEREx Ultracool Dwarf Spectrophotometric Atlas (SUDA): Atmospheric and Fundamental Parameters of Ultracool Dwarfs"
     authors:
@@ -79,32 +94,39 @@ references:
     year: 2021
     doi: 10.1093/mnras/stab2586
   - type: article
-    title: "Models of very-low-mass stars, brown dwarfs and exoplanets"
+    title: "The relationship between infrared, optical, and ultraviolet extinction"
     authors:
-      - family-names: Allard
-        given-names: F.
-    journal: "Philosophical Transactions of the Royal Society A"
-    volume: 370
-    start: 2765
-    end: 2777
-    year: 2012
-    doi: 10.1098/rsta.2011.0269
+      - family-names: Cardelli
+        given-names: Jason A.
+      - family-names: Clayton
+        given-names: Geoffrey C.
+      - family-names: Mathis
+        given-names: John S.
+    journal: "The Astrophysical Journal"
+    volume: 345
+    start: 245
+    year: 1989
+    doi: 10.1086/167900
   - type: article
-    title: "The Infrared Telescope Facility (IRTF) Spectral Library: Cool Stars"
+    title: "A UV-to-Near-infrared QSO Composite Spectrum from the SPHEREx All-Sky Survey"
     authors:
-      - family-names: Rayner
-        given-names: John T.
-      - family-names: Cushing
-        given-names: Michael C.
-      - family-names: Vacca
-        given-names: William D.
-    journal: "The Astrophysical Journal Supplement Series"
-    volume: 185
-    issue: 2
-    start: 289
-    end: 432
-    year: 2009
-    doi: 10.1088/0067-0049/185/2/289
+      - family-names: Kim
+        given-names: Minjin
+    journal: "arXiv e-prints"
+    year: 2026
+    doi: 10.48550/arXiv.2607.10282
+    url: "https://arxiv.org/abs/2607.10282"
+    notes: "arXiv:2607.10282v2, accepted by The Astrophysical Journal Supplement Series"
+  - type: article
+    title: "Three Hundred Quasars from the Couch: A first look at high-redshift quasar discovery with SPHEREx"
+    notes: "With Kim et al., most of the spectra from which the quasar template was learned"
+    authors:
+      - family-names: Davies
+        given-names: Frederick B.
+    journal: "arXiv e-prints"
+    year: 2026
+    doi: 10.48550/arXiv.2603.10135
+    url: "https://arxiv.org/abs/2603.10135"
   - type: article
     title: "A SPHEREx Pipeline and Spectral Library for Ultracool Dwarfs"
     authors:
@@ -115,3 +137,11 @@ references:
     doi: 10.48550/arXiv.2604.22012
     url: "https://arxiv.org/abs/2604.22012"
     notes: "arXiv:2604.22012v2, accepted by The Astrophysical Journal"
+  - type: report
+    title: "SPHEREx Explanatory Supplement (SSDC-DP-017)"
+    authors:
+      - name: "SPHEREx Science Data Center Team"
+    institution:
+      name: "NASA/IPAC Infrared Science Archive"
+    year: 2026
+    url: "https://irsa.ipac.caltech.edu/data/SPHEREx/docs/SPHEREx_Expsupp_QR.pdf"

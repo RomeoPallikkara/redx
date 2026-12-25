@@ -4,24 +4,23 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "redx"
-version = "0.1.0.dev0"
-description = "Template-based redshift and classification for SPHEREx spectrophotometry"
+dynamic = ["version"]
+description = "Finds quasars in SPHEREx spectra and measures their redshifts"
 readme = "README.md"
-requires-python = ">=3.9"
-license = "MIT"
-license-files = ["LICENSE"]
+requires-python = ">=3.10"
+license = "MIT AND CC-BY-4.0"
+license-files = ["LICENSE", "redx/data/README.md"]
 authors = [{ name = "Romeo Pallikkara" }]
-keywords = ["astronomy", "spectroscopy", "SPHEREx", "quasars", "redshift", "photometric-redshift"]
+keywords = ["astronomy", "SPHEREx", "quasars", "redshift", "classification"]
 classifiers = [
-    "Development Status :: 3 - Alpha",
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
     "Programming Language :: Python :: 3",
     "Topic :: Scientific/Engineering :: Astronomy",
-    "Intended Audience :: Science/Research",
 ]
 dependencies = [
     "numpy>=1.21",
     "astropy>=5.0",
-    "matplotlib>=3.5",
 ]
 
 [project.optional-dependencies]
@@ -31,10 +30,21 @@ test = ["pytest"]
 redx = "redx.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/romeopallikkara/redx"
+Homepage = "https://github.com/RomeoPallikkara/redx"
+Issues = "https://github.com/RomeoPallikkara/redx/issues"
+Changelog = "https://github.com/RomeoPallikkara/redx/blob/main/CHANGELOG.md"
 
-[tool.setuptools.packages.find]
-include = ["redx*"]
+[tool.setuptools]
+packages = ["redx", "redx.data"]
 
 [tool.setuptools.package-data]
-redx = ["data/**/*"]
+"redx.data" = ["*"]
+
+[tool.setuptools.dynamic]
+version = { attr = "redx.__version__" }
+
+[tool.pytest.ini_options]
+minversion = "6"
+testpaths = ["tests"]
+addopts = ["-ra", "--strict-config", "--strict-markers"]
+xfail_strict = true

@@ -1,0 +1,3 @@
+include CHANGELOG.md CITATION.cff
+recursive-include docs *.md *.svg *.tbl
+recursive-include tests *.py

@@ -1,17 +1,10 @@
-"""RedX: template-based redshift and classification for SPHEREx spectra.
+"""RedX finds quasars in SPHEREx spectra and measures their redshifts. It also recognises galaxies and stars.
 
     import redx
-    r = redx.classify('spectrum.tbl')
-    print(redx.summary(r))
+    redx.classify('spectrum.fits')
 """
-from importlib.metadata import version as _version, PackageNotFoundError
-from .core import classify, summary, QUALITY, REASONS, WARNINGS
-from .reader import read_spectrum, Spectrum
-from .templates import build_library
+__version__ = '1.0.0'
 
-try:
-    __version__ = _version('redx')
-except PackageNotFoundError:
-    __version__ = 'unknown'
+from .core import classify
 
-__all__ = ['__version__', 'classify', 'QUALITY', 'REASONS', 'WARNINGS', 'summary', 'read_spectrum', 'Spectrum', 'build_library']
+__all__ = ['classify', '__version__']
